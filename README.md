@@ -2,6 +2,10 @@
 
 Below is a selection of repositories related to my doctoral and master’s research work:
 
+* **PhD Dissertation.**  
+  Full LaTeX source code of my doctoral dissertation.  
+  Repository: [https://github.com/shayansss/PhD](https://github.com/shayansss/PhD)
+
 * **EHML: Extended Hybrid Machine Learning.**
   Implementation of advanced extensions to hybrid machine learning frameworks, including physics-constrained data augmentation for multi-fidelity surrogate modeling. Developed using TensorFlow and integrated with Abaqus finite element simulations.
   Repository: [https://github.com/shayansss/ehml](https://github.com/shayansss/ehml)
@@ -21,10 +25,6 @@ Below is a selection of repositories related to my doctoral and master’s resea
 * **BioUMAT: Abaqus Fortran Subroutines for Cartilage Multiphase Modeling.**
   Fortran 77 implementation of UMAT, FLOW, and SDVINI subroutines for a multiphasic cartilage model originally proposed in my Master’s thesis. With minor refinements, this model has been used in multiple peer-reviewed publications.
   Repository: [https://github.com/shayansss/msc](https://github.com/shayansss/msc)
-
-* **PhD Dissertation.**
-  The full LaTeX source code of my doctoral dissertation is available here:
-  Repository: [https://github.com/shayansss/PhD](https://github.com/shayansss/PhD)
 
 # Other Data
 
