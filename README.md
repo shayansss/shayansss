@@ -1,4 +1,4 @@
-# PhD and MSc Research Projects
+# Academic Projects
 
 Below is a selection of repositories related to my doctoral and master’s research work:
 
@@ -26,6 +26,6 @@ Below is a selection of repositories related to my doctoral and master’s resea
   Fortran 77 implementation of UMAT, FLOW, and SDVINI subroutines for a multiphasic cartilage model originally proposed in my Master’s thesis. With minor refinements, this model has been used in multiple peer-reviewed publications.
   Repository: [https://github.com/shayansss/msc](https://github.com/shayansss/msc)
 
-# Other Data
+# Industrial Projects
 
 Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
