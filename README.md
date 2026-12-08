@@ -2,19 +2,30 @@
 
 **Senior Data Scientist | PhD in Computer Science | Scientific Machine Learning**
 
+I develop data-driven and physics-informed computational solutions at the intersection of computer science, applied mathematics and engineering.
+
 ## 💫 About me
 
-- 🧠 I develop machine learning and scientific computing solutions for engineering problems.
-- 🌉 My industry work focuses on digital twins, structural health monitoring and automated operational modal analysis at [CAEmate](https://caemate.com/).
-- 📈 I work with time-series analysis, signal processing, anomaly detection, clustering and numerical optimization.
-- 🔬 My research focuses on scientific machine learning, graph neural networks and multi-fidelity surrogate modeling.
-- ⚙️ My engineering research includes computational biomechanics, finite element modeling (FEM), multiphysics simulations and numerical analysis of soft biological tissues.
-- 🐍 Python is my primary programming language.
+- 🧠 **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
+- 🌉 **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
+- 📈 **Time-series analysis and signal processing:** automated Operational Modal Analysis (OMA), Frequency Domain Decomposition (FDD), Stochastic Subspace Identification (SSI) and Kalman filtering.
+- 🔬 **Scientific computing:** numerical analysis, statistical modeling, data assimilation, parameter estimation and numerical optimization.
+- ⚙️ **Computational engineering:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
+- 🐍 **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
+
+## 🎓 Education
+
+- **PhD in Computer Science** — Free University of Bozen-Bolzano, Italy (2019–2024). Research on hybrid machine learning and numerical analysis of cartilage biomechanics.
+- **MSc in Biomedical Engineering** — Iran University of Science and Technology (2015–2018). Focus on biomechanics and computational modeling.
+- **BSc in Mechanical Engineering** — Islamic Azad University, Roudehen Branch (2010–2015). Focus on solid mechanics and design.
 
 ## 🌐 Find me
 
 [![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
-[![Publications](https://img.shields.io/badge/Publications-475569?style=for-the-badge&logo=googlescholar&logoColor=white)](https://shayansss.github.io/publications.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eBcTd_QAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0789-6394)
+[![Publications](https://img.shields.io/badge/Publications-475569?style=for-the-badge)](https://shayansss.github.io/publications.pdf)
 
 ## 💻 Tech stack
 
@@ -29,6 +40,7 @@
 **Machine learning & scientific computing**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -40,9 +52,13 @@
 **Data & visualization**
 
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=for-the-badge&logo=duckdb&logoColor=black)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
+![ParaView](https://img.shields.io/badge/ParaView-334155?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ## 📚 Academic Projects
@@ -75,4 +91,16 @@ Below is a selection of repositories related to my doctoral and master’s resea
 
 ## 🏗️ Industrial Projects
 
+**AI-driven digital twins for structural health monitoring — [CAEmate](https://caemate.com/) (February 2024–present)**
+
+As a Senior Data Scientist, I develop engineering analytics for bridges, viaducts and other infrastructure, contributing to software modules integrated into [WeStatiX](https://westatix.com/). My work includes automated vibration and modal analysis, time-series processing, clustering, anomaly detection, data-quality assessment, model calibration, optimization and machine-learning surrogates for physics-based simulations.
+
 Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
+
+## 📖 Research & academic service
+
+My research covers scientific machine learning, finite element analysis and computational biomechanics, with publications in venues including *IEEE Access*, *Computers in Biology and Medicine* and the *Journal of the Mechanical Behavior of Biomedical Materials*.
+
+I have also served as a university teaching assistant in mathematics, mentored junior developers and researchers, and reviewed manuscripts for international scientific journals.
+
+[Full publication list](https://shayansss.github.io/publications.pdf) · [ORCID profile](https://orcid.org/0000-0002-0789-6394)
