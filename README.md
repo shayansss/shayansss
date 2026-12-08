@@ -1,18 +1,18 @@
-# Hi, I'm Shayan 👋
+# Hi, I'm Shayan
 
 **Senior Data Scientist | PhD in Computer Science | Scientific Machine Learning**
 
 I develop data-driven and physics-informed computational solutions at the intersection of computer science, applied mathematics and engineering.
 
-## 💫 About me
+## About me
 
-- 🧠 **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
-- 🌉 **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
-- 📈 **Time-series analysis and signal processing:** automated Operational Modal Analysis (OMA), Frequency Domain Decomposition (FDD), Stochastic Subspace Identification (SSI) and Kalman filtering.
-- ⚙️ **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
-- 🐍 **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
+- **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
+- **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
+- **Time-series analysis and signal processing:** automated Operational Modal Analysis (OMA), Frequency Domain Decomposition (FDD), Stochastic Subspace Identification (SSI) and Kalman filtering.
+- **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
+- **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
 
-## 🌐 Find me
+## Find me
 
 [![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
@@ -20,7 +20,7 @@ I develop data-driven and physics-informed computational solutions at the inters
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0789-6394)
 [![Publications](https://img.shields.io/badge/Publications-475569?style=for-the-badge)](https://shayansss.github.io/publications.pdf)
 
-## 📚 Academic research
+## Academic research
 
 Below is a selection of repositories related to my doctoral and master’s research work:
 
@@ -63,9 +63,9 @@ I have also served as a university teaching assistant in mathematics, mentored j
 - Frontiers in Bioengineering and Biotechnology
 - Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine
 
-## 🏗️ Industrial projects
+## Industrial projects
 
-**AI-driven digital twins for structural health monitoring — [CAEmate](https://caemate.com/) (February 2024–present)**
+**AI-driven digital twins for structural health monitoring at [CAEmate](https://caemate.com/) (since February 2024)**
 
 As a Senior Data Scientist, I develop engineering analytics for bridges, viaducts and other infrastructure, contributing to software modules integrated into [WeStatiX](https://westatix.com/). My work includes automated vibration and modal analysis, time-series processing, clustering, anomaly detection, data-quality assessment, model calibration, optimization and machine-learning surrogates for physics-based simulations.
 
