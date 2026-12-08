@@ -1,15 +1,15 @@
 # Hi, I'm Shayan 👋
 
-**Senior Data Scientist | PhD in Engineering | Scientific Machine Learning**
+**Senior Data Scientist | PhD in Computer Science | Scientific Machine Learning**
 
 ## 💫 About me
 
 - 🧠 I develop machine learning and scientific computing solutions for engineering problems.
 - 🌉 My industry work focuses on digital twins, structural health monitoring and automated operational modal analysis at [CAEmate](https://caemate.com/).
 - 📈 I work with time-series analysis, signal processing, anomaly detection, clustering and numerical optimization.
-- 🔬 My research focuses on physics-based machine learning, graph neural networks, multi-fidelity surrogate modeling and finite element analysis.
+- 🔬 My research focuses on scientific machine learning, graph neural networks and multi-fidelity surrogate modeling.
+- ⚙️ My engineering research includes computational biomechanics, finite element modeling (FEM), multiphysics simulations and numerical analysis of soft biological tissues.
 - 🐍 Python is my primary programming language.
-- 🔒 Most of my industrial work is proprietary and cannot be shared publicly.
 
 ## 🌐 Find me
 
@@ -45,21 +45,34 @@
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-## 📚 Selected projects
+## 📚 Academic Projects
 
-| Project | Description |
-| :--- | :--- |
-| [EHML](https://github.com/shayansss/ehml) | Multi-fidelity and multiscale graph learning with physics-constrained data augmentation. |
-| [HML](https://github.com/shayansss/hml) | Hybrid machine learning for finite element surrogate modeling of soft tissues. |
-| [PSA](https://github.com/shayansss/psa) | Numerical optimization framework for pre-stressing in cartilage biomechanics. |
-| [PMSE](https://github.com/shayansss/pmse) | Pointwise mean squared error for evaluating spatial surrogate predictions. |
-| [BioUMAT](https://github.com/shayansss/bioumat) | Fortran subroutines for multiphasic cartilage modeling in Abaqus. |
-| [PhD dissertation](https://github.com/shayansss/PhD) | Full LaTeX source of my doctoral dissertation. |
-| [Scientific Python](https://github.com/shayansss/python) | Notes and tutorials for scientific data science (in progress). |
+Below is a selection of repositories related to my doctoral and master’s research work:
 
-## 📊 GitHub stats
+* **PhD Dissertation.**  
+  Full LaTeX source code of my doctoral dissertation.  
+  Repository: [https://github.com/shayansss/PhD](https://github.com/shayansss/PhD)
 
-<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=shayansss&show_icons=true&theme=transparent&hide_border=true" />
-<img height="165" alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=shayansss&theme=transparent&hide_border=true" />
+* **EHML: Extended Hybrid Machine Learning.**  
+  Implementation of advanced extensions to hybrid machine learning frameworks, including physics-constrained data augmentation for multi-fidelity surrogate modeling. Developed using TensorFlow and integrated with Abaqus finite element simulations.  
+  Repository: [https://github.com/shayansss/ehml](https://github.com/shayansss/ehml)
 
-<sub>Public GitHub activity represents only a portion of my professional work.</sub>
+* **PSA: Pre-Stress Algorithm.**  
+  A unified optimization framework for large-scale pre-stressing analysis in articular cartilage models. Implemented using Abaqus Fortran subroutines combined with Python-based automation scripts.  
+  Repository: [https://github.com/shayansss/psa](https://github.com/shayansss/psa)
+
+* **HML: Hybrid Machine Learning.**  
+  Implementation of a novel hybrid machine learning methodology for multi-fidelity surrogate modeling of finite element simulations, with applications in multi-physics modeling of soft biological tissues.  
+  Repository: [https://github.com/shayansss/hml](https://github.com/shayansss/hml)
+
+* **PMSE: Pointwise Mean Squared Error.**  
+  Development of a pointwise error metric tailored for machine-learning-based surrogate modeling. Implemented in Python using Keras and coupled with Abaqus simulations.  
+  Repository: [https://github.com/shayansss/pmse](https://github.com/shayansss/pmse)
+
+* **BioUMAT: Abaqus Fortran Subroutines for Cartilage Multiphase Modeling.**  
+  Fortran 77 implementation of UMAT, FLOW, and SDVINI subroutines for a multiphasic cartilage model originally proposed in my Master’s thesis. With minor refinements, this model has been used in multiple peer-reviewed publications.  
+  Repository: [https://github.com/shayansss/bioumat](https://github.com/shayansss/bioumat)
+
+## 🏗️ Industrial Projects
+
+Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
