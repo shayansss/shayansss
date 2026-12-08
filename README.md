@@ -58,10 +58,9 @@ I have also served as a university teaching assistant in mathematics, mentored j
 - IEEE Access
 - IEEE Geoscience and Remote Sensing Letters
 - Computers in Biology and Medicine
-- PLOS ONE
 - Frontiers in Artificial Intelligence
 - Frontiers in Bioengineering and Biotechnology
-- Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine
+- Other international scientific journals
 
 ## 🏗️ Industrial projects
 
