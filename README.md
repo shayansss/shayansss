@@ -10,6 +10,8 @@ I develop data-driven and physics-informed computational solutions at the inters
 - **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
 - **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
 
+## 🌐 Find me
+
 [![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eBcTd_QAAAAJ&hl=en)
