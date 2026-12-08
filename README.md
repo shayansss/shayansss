@@ -82,7 +82,16 @@ My research covers scientific machine learning, finite element analysis and comp
 
 I have also served as a university teaching assistant in mathematics, mentored junior developers and researchers, and reviewed manuscripts for international scientific journals.
 
-[Full publication list](https://shayansss.github.io/publications.pdf) · [ORCID profile](https://orcid.org/0000-0002-0789-6394)
+**Selected journals I have reviewed for:**
+
+- Scientific Reports (Nature Portfolio)
+- IEEE Access
+- IEEE Geoscience and Remote Sensing Letters
+- Computers in Biology and Medicine
+- PLOS ONE
+- Frontiers in Artificial Intelligence
+- Frontiers in Bioengineering and Biotechnology
+- Proceedings of the Institution of Mechanical Engineers, Part H: Journal of Engineering in Medicine
 
 ## 🏗️ Industrial projects
 
