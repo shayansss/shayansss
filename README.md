@@ -2,7 +2,7 @@
 
 **Senior Data Scientist | PhD in Computer Science | Scientific Machine Learning**
 
-I develop data-driven and physics-informed computational solutions at the intersection of computer science, applied mathematics and engineering.
+My work combines computer science, applied mathematics and engineering, with a focus on the following areas:
 
 - **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
 - **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
