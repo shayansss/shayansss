@@ -4,15 +4,11 @@
 
 I develop data-driven and physics-informed computational solutions at the intersection of computer science, applied mathematics and engineering.
 
-## 💫 About me
-
 - **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
 - **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
 - **Time-series analysis and signal processing:** automated Operational Modal Analysis (OMA), Frequency Domain Decomposition (FDD), Stochastic Subspace Identification (SSI) and Kalman filtering.
 - **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
 - **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
-
-## 🌐 Find me
 
 [![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
