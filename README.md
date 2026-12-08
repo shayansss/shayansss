@@ -54,12 +54,11 @@ I have also served as a university teaching assistant in mathematics, mentored j
 
 **Selected journals I have reviewed for:**
 
-- Scientific Reports (Nature Portfolio)
-- IEEE Access
-- IEEE Geoscience and Remote Sensing Letters
-- Computers in Biology and Medicine
 - Frontiers in Artificial Intelligence
 - Frontiers in Bioengineering and Biotechnology
+- IEEE Geoscience and Remote Sensing Letters
+- Computers in Biology and Medicine
+- Scientific Reports (Nature Portfolio)
 - Other international scientific journals
 
 ## 🏗️ Industrial projects
