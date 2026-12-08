@@ -27,13 +27,11 @@ I develop data-driven and physics-informed computational solutions at the inters
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Fortran](https://img.shields.io/badge/Fortran-734F96?style=for-the-badge&logo=fortran&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
 
 **Machine learning & scientific computing**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![PyTorch Geometric](https://img.shields.io/badge/PyTorch_Geometric-3C2179?style=for-the-badge)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
@@ -51,10 +49,8 @@ I develop data-driven and physics-informed computational solutions at the inters
 ![Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=for-the-badge&logo=apacheparquet&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
 ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge)
-![ParaView](https://img.shields.io/badge/ParaView-334155?style=for-the-badge)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
-## 📚 Academic Projects
+## 📚 Academic research
 
 Below is a selection of repositories related to my doctoral and master’s research work:
 
@@ -82,18 +78,16 @@ Below is a selection of repositories related to my doctoral and master’s resea
   Fortran 77 implementation of UMAT, FLOW, and SDVINI subroutines for a multiphasic cartilage model originally proposed in my Master’s thesis. With minor refinements, this model has been used in multiple peer-reviewed publications.  
   Repository: [https://github.com/shayansss/bioumat](https://github.com/shayansss/bioumat)
 
-## 🏗️ Industrial Projects
+My research covers scientific machine learning, finite element analysis and computational biomechanics, with publications in venues like *IEEE Access* and *Computers in Biology and Medicine*.
+
+I have also served as a university teaching assistant in mathematics, mentored junior developers and researchers, and reviewed manuscripts for international scientific journals.
+
+[Full publication list](https://shayansss.github.io/publications.pdf) · [ORCID profile](https://orcid.org/0000-0002-0789-6394)
+
+## 🏗️ Industrial projects
 
 **AI-driven digital twins for structural health monitoring — [CAEmate](https://caemate.com/) (February 2024–present)**
 
 As a Senior Data Scientist, I develop engineering analytics for bridges, viaducts and other infrastructure, contributing to software modules integrated into [WeStatiX](https://westatix.com/). My work includes automated vibration and modal analysis, time-series processing, clustering, anomaly detection, data-quality assessment, model calibration, optimization and machine-learning surrogates for physics-based simulations.
 
 Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
-
-## 📖 Academic service
-
-My research covers scientific machine learning, finite element analysis and computational biomechanics, with publications in venues like *IEEE Access* and *Computers in Biology and Medicine*.
-
-I have also served as a university teaching assistant in mathematics, mentored junior developers and researchers, and reviewed manuscripts for international scientific journals.
-
-[Full publication list](https://shayansss.github.io/publications.pdf) · [ORCID profile](https://orcid.org/0000-0002-0789-6394)
