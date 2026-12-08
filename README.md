@@ -9,15 +9,8 @@ I develop data-driven and physics-informed computational solutions at the inters
 - 🧠 **Machine learning:** graph neural networks, multi-fidelity and multiscale learning, surrogate modeling, clustering, anomaly detection and model-order reduction.
 - 🌉 **Industrial data science:** AI-driven digital twins and structural health monitoring at [CAEmate](https://caemate.com/), with a focus on infrastructure and predictive maintenance.
 - 📈 **Time-series analysis and signal processing:** automated Operational Modal Analysis (OMA), Frequency Domain Decomposition (FDD), Stochastic Subspace Identification (SSI) and Kalman filtering.
-- 🔬 **Scientific computing:** numerical analysis, statistical modeling, data assimilation, parameter estimation and numerical optimization.
-- ⚙️ **Computational engineering:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
+- ⚙️ **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
 - 🐍 **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
-
-## 🎓 Education
-
-- **PhD in Computer Science** — Free University of Bozen-Bolzano, Italy (2019–2024). Research on hybrid machine learning and numerical analysis of cartilage biomechanics.
-- **MSc in Biomedical Engineering** — Iran University of Science and Technology (2015–2018). Focus on biomechanics and computational modeling.
-- **BSc in Mechanical Engineering** — Islamic Azad University, Roudehen Branch (2010–2015). Focus on solid mechanics and design.
 
 ## 🌐 Find me
 
@@ -97,9 +90,9 @@ As a Senior Data Scientist, I develop engineering analytics for bridges, viaduct
 
 Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
 
-## 📖 Research & academic service
+## 📖 Academic service
 
-My research covers scientific machine learning, finite element analysis and computational biomechanics, with publications in venues including *IEEE Access*, *Computers in Biology and Medicine* and the *Journal of the Mechanical Behavior of Biomedical Materials*.
+My research covers scientific machine learning, finite element analysis and computational biomechanics, with publications in venues like *IEEE Access* and *Computers in Biology and Medicine*.
 
 I have also served as a university teaching assistant in mathematics, mentored junior developers and researchers, and reviewed manuscripts for international scientific journals.
 
