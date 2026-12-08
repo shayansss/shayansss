@@ -59,7 +59,7 @@ I have also served as a university teaching assistant in mathematics, mentored j
 - IEEE Geoscience and Remote Sensing Letters
 - Computers in Biology and Medicine
 - Scientific Reports (Nature Portfolio)
-- Other international scientific journals
+- etc.
 
 ## 🏗️ Industrial projects
 
