@@ -10,14 +10,6 @@ I develop data-driven and physics-informed computational solutions at the inters
 - **Computational biomechanics:** computational biomechanics, finite element modeling (FEM), continuum mechanics, constitutive modeling and multiphysics simulation of biological tissues.
 - **Software development:** scientific Python, production-oriented analytics pipelines, collaborative development, testing and mentoring.
 
-## 🌐 Find me
-
-[![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
-[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eBcTd_QAAAAJ&hl=en)
-[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0789-6394)
-[![Publications](https://img.shields.io/badge/Publications-475569?style=for-the-badge)](https://shayansss.github.io/publications.pdf)
-
 ## 📚 Academic research
 
 Below is a selection of repositories related to my doctoral and master’s research work:
@@ -66,3 +58,11 @@ I have also served as a university teaching assistant in mathematics, mentored j
 As a Senior Data Scientist, I develop engineering analytics for bridges, viaducts and other infrastructure, contributing to software modules integrated into [WeStatiX](https://westatix.com/). My work includes automated vibration and modal analysis, time-series processing, clustering, anomaly detection, data-quality assessment, model calibration, optimization and machine-learning surrogates for physics-based simulations.
 
 Due to confidentiality agreements related to my professional engagements, I am unable to share other datasets and proprietary code developed in the context of industry projects.
+
+## 🌐 Find me
+
+[![Website](https://img.shields.io/badge/Website-254E70?style=for-the-badge&logo=githubpages&logoColor=white)](https://shayansss.github.io/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayansajjadi/)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=eBcTd_QAAAAJ&hl=en)
+[![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0789-6394)
+[![Publications](https://img.shields.io/badge/Publications-475569?style=for-the-badge)](https://shayansss.github.io/publications.pdf)
